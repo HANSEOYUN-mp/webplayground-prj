@@ -70,9 +70,14 @@ const MONTHLY_DATA: MonthlyEvents[] = [
     month: 11, // December
     monthName: "12월",
     events: [
-      { id: "18", day: 9, dayDisplay: "9일", title: "FOMC 금리결정" },
+      { id: "21", day: 4, dayDisplay: "4일", title: "11월 고용보고서 (NFP)" },
+      { id: "18", day: 9, dayDisplay: "9일", title: "FOMC 금리결정·점도표" },
+      { id: "22", day: 10, dayDisplay: "10일", title: "11월 CPI (소비자물가)" },
       { id: "19", day: 11, dayDisplay: "11일", title: "리밸런싱 (S&P + 나스닥)" },
-      { id: "20", day: 18, dayDisplay: "18일", title: "네마녀의날 (선물옵션만기)" }
+      { id: "23", day: 15, dayDisplay: "15일", title: "11월 PPI (생산자물가)" },
+      { id: "24", day: 16, dayDisplay: "16일", title: "11월 소매판매" },
+      { id: "20", day: 18, dayDisplay: "18일", title: "네마녀의날 (선물옵션만기)" },
+      { id: "25", day: 23, dayDisplay: "23일", title: "11월 PCE·3Q GDP확정" }
     ],
     unscheduledEvents: ["2027년 가이던스 발표 (일자 미정)"]
   }

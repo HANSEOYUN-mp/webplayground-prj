@@ -64,7 +64,7 @@ export function TreasuryGoldWidget() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [isRefreshing, setIsRefreshing] = useState(false);
-  const [isExpanded, setIsExpanded] = useState(false); // 디폴트 접힌 상태
+  const [isExpanded, setIsExpanded] = useState(true); // 디폴트 펼침 상태
 
   const [period, setPeriod] = useState<Period>("20Y");
   const [isDark, setIsDark] = useState(false);
